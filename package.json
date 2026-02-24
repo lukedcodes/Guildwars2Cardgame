@@ -1,0 +1,19 @@
+{
+  "name": "guildwards2-cardgame",
+  "version": "1.0.0",
+  "description": "Guild Wars 2 Card Game",
+  "main": "index.js",
+  "scripts": {
+    "start": "gulp",
+    "build": "gulp build"
+  },
+  "author": "Luke Dowding",
+  "license": "ISC",
+  "devDependencies": {
+    "browser-sync": "^2.29.3",
+    "gulp": "^4.0.2",
+    "gulp-clean-css": "^4.3.0",
+    "gulp-concat": "^2.6.1",
+    "gulp-file-include": "^2.3.0"
+  }
+}
